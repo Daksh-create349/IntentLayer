@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IntentLayer Vanilla Example</title>
+  </head>
+  <body>
+    <main>
+      <h1>Vanilla TypeScript Consumer</h1>
+      <p>Imports built <code>@intentlayer/dom</code> tarball with zero React dependency.</p>
+      <div id="region">
+        <button id="slot-1" type="button">Asha</button>
+        <button id="slot-2" type="button">Neha</button>
+      </div>
+      <div style="margin-top: 12px;">
+        <button id="swap-btn" type="button">Swap Rows</button>
+        <button id="reset-btn" type="button">Reset</button>
+      </div>
+      <div id="review" hidden>
+        <p id="review-text"></p>
+        <div id="review-options"></div>
+        <button id="review-cancel" type="button">Cancel</button>
+      </div>
+      <pre id="log">Simulated log: []</pre>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

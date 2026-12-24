@@ -1,0 +1,15 @@
+{
+  "name": "intentlayer-vanilla-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview --port 4174",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@intentlayer/core": "file:./vendor/intentlayer-core-0.1.0.tgz",
+    "@intentlayer/dom": "file:./vendor/intentlayer-dom-0.1.0.tgz"
+  }
+}
