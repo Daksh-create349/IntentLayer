@@ -5,8 +5,7 @@
   "type": "module",
   "workspaces": [
     "packages/*",
-    "apps/*",
-    "examples/vanilla"
+    "apps/*"
   ],
   "scripts": {
     "build": "npm run build:packages && npm run build:lab",
